@@ -391,5 +391,14 @@ dbx.collection('cats').onSnapshot(s=>{D.cats=s.docs.map(d=>({id:d.id,n:(d.data()
 dbx.doc('settings/main').onSnapshot(s=>{const x=s.exists?s.data():{};D.hide=pj(x.hide,[]);D.ui=pj(x.ui,{});reload()},er);
 head()})();
 </script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyBZ5Gp0DWiH8BbL2wVdozQrJtrnreK1d0Y",
+    authDomain: "tess-8ab02.firebaseapp.com",
+    projectId: "tess-8ab02",
+    storageBucket: "tess-8ab02.firebasestorage.app",
+    messagingSenderId: "302862045405",
+    appId: "1:302862045405:web:e0dd6695d63fa023254b34",
+    measurementId: "G-X67P9EWXES"
+  };
 </body>
 </html>
